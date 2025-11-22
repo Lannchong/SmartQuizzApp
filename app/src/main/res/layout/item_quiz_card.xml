@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="12dp"
+    android:layout_marginTop="8dp"
+    android:cardElevation="4dp"
+    android:cardCornerRadius="12dp"
+    android:padding="12dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView android:id="@+id/tvQuizTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Cerdas Cermat Online"
+            android:textStyle="bold"/>
+
+        <TextView android:id="@+id/tvQuizDesc"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Topik: Pengetahuan umum"
+            android:layout_marginTop="6dp"/>
+
+        <Button
+            android:id="@+id/btnStartQuiz"
+            android:layout_width="wrap_content"
+            android:layout_height="36dp"
+            android:layout_marginTop="8dp"
+            android:text="Mulai Kuis"
+            android:background="@drawable/button_round"/>
+    </LinearLayout>
+
+</androidx.cardview.widget.CardView>

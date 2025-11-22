@@ -1,0 +1,39 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="400dp"
+    android:height="160dp"
+    android:viewportWidth="400"
+    android:viewportHeight="160">
+
+    <path
+        android:fillColor="#82A5F6"
+        android:pathData="
+            M0,0
+            L400,0
+            L400,60
+            C380,80 360,40 340,70
+            C320,100 300,60 280,90
+            C260,120 240,70 220,100
+            C200,130 180,60 160,90
+            C140,120 120,70 100,100
+            C80,130 60,70 40,110
+            C20,140 10,120 0,110
+            Z" />
+    <group
+        android:translateY="9">
+        <!-- geser shadow 6dp ke bawah -->
+        <path
+            android:fillColor="#335477FF"
+            android:pathData="
+            M0,0
+            L400,0
+            L400,60
+            C380,80 360,40 340,70
+            C320,100 300,60 280,90
+            C260,120 240,70 220,100
+            C200,130 180,60 160,90
+            C140,120 120,70 100,100
+            C80,130 60,70 40,110
+            C20,140 10,120 0,110
+            Z" />
+    </group>
+</vector>
